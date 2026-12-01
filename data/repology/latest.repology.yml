@@ -1,3 +1,86 @@
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.2
+  origversion: 1.4.2-2
+  status: outdated
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-2
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-1
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: raspbian_stable
+  subrepo: main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-2
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: rosa_2019_1
+  subrepo: contrib/release
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+    - tcptrack-debuginfo
+    - tcptrack-debugsource
+  visiblename: tcptrack
+  version: 1.4.2
+  origversion: 1.4.2-5
+  status: outdated
+  summary: A packet sniffer which displays TCP information like the 'top' command
+  maintainers:
+    - pastordidi@gmail.com
+  licenses:
+    - GPLv2+
+  categories:
+    - Monitoring
+- repo: raspbian_testing
+  subrepo: main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-3
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
 - repo: alt_p11
   srcname: tcptrack
   binnames:
@@ -171,22 +254,6 @@
   summary: Displays information about tcp connections on a network interface
   licenses:
     - LicenseRef-Callaway-LGPLv2+
-  categories:
-    - Unspecified
-- repo: fedora_39
-  subrepo: release
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-    - tcptrack-debuginfo
-    - tcptrack-debugsource
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-12.fc39
-  status: newest
-  summary: Displays information about tcp connections on a network interface
-  licenses:
-    - LGPLv2+
   categories:
     - Unspecified
 - repo: fedora_40
@@ -473,89 +540,6 @@
   version: 1.4.0
   origversion: 1.4.0-4
   status: outdated
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.2
-  origversion: 1.4.2-2
-  status: outdated
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-2
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-1
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: raspbian_stable
-  subrepo: main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-2
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: raspbian_testing
-  subrepo: main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-3
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: rosa_2019_1
-  subrepo: contrib/release
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-    - tcptrack-debuginfo
-    - tcptrack-debugsource
-  visiblename: tcptrack
-  version: 1.4.2
-  origversion: 1.4.2-5
-  status: outdated
-  summary: A packet sniffer which displays TCP information like the 'top' command
-  maintainers:
-    - pastordidi@gmail.com
-  licenses:
-    - GPLv2+
-  categories:
-    - Monitoring
 - repo: rosa_13
   subrepo: contrib/release
   srcname: tcptrack
