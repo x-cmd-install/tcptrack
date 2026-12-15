@@ -1,3 +1,35 @@
+- repo: parrot
+  subrepo: parrot/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-2
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: pld
+  srcname: tcptrack
+  visiblename: tcptrack
+  version: 1.4.0
+  origversion: 1.4.0-4
+  status: outdated
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-2
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
 - repo: alt_p11
   srcname: tcptrack
   binnames:
@@ -75,84 +107,6 @@
   visiblename: tcptrack
   version: 1.4.3
   origversion: 1.4.3-1
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: debian_13
-  subrepo: trixie/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-2
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: debian_14
-  subrepo: forky/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-3
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: debian_unstable
-  subrepo: sid/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-3
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: deepin_25
-  subrepo: community
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-2
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - misc
-- repo: devuan_4_0
-  subrepo: chimaera/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.2
-  origversion: 1.4.2-2
-  status: outdated
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: devuan_unstable
-  subrepo: unstable/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-3
   status: newest
   maintainers:
     - hyperair@debian.org
@@ -401,6 +355,17 @@
     - bjorn.forsman@gmail.com
   licenses:
     - LGPL-2.1
+- repo: nix_stable_26_11
+  srcname: tcptrack
+  visiblename: tcptrack
+  version: 1.4.3-unstable-2017-04-29
+  origversion: null
+  status: ignored
+  summary: libpcap based program for live TCP connection monitoring
+  maintainers:
+    - bjorn.forsman@gmail.com
+  licenses:
+    - GPL-2.0-or-later
 - repo: nix_unstable
   srcname: tcptrack
   visiblename: tcptrack
@@ -411,7 +376,7 @@
   maintainers:
     - bjorn.forsman@gmail.com
   licenses:
-    - LGPL-2.1
+    - GPL-2.0-or-later
 - repo: pardus_21
   subrepo: main
   srcname: tcptrack
@@ -421,103 +386,6 @@
   version: 1.4.2
   origversion: 1.4.2-2
   status: outdated
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: parrot
-  subrepo: parrot-updates/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-2
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: parrot
-  subrepo: parrot/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-2
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: pld
-  srcname: tcptrack
-  visiblename: tcptrack
-  version: 1.4.0
-  origversion: 1.4.0-4
-  status: outdated
-- repo: pureos_byzantium
-  subrepo: byzantium/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.2
-  origversion: 1.4.2-2
-  status: outdated
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-2
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-1
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: raspbian_stable
-  subrepo: main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-2
-  status: newest
-  maintainers:
-    - hyperair@debian.org
-  categories:
-    - net
-- repo: raspbian_testing
-  subrepo: main
-  srcname: tcptrack
-  binnames:
-    - tcptrack
-  visiblename: tcptrack
-  version: 1.4.3
-  origversion: 1.4.3-3
-  status: newest
   maintainers:
     - hyperair@debian.org
   categories:
@@ -755,3 +623,146 @@
     - leah@vuxu.org
   licenses:
     - GPL-2.0-or-later
+- repo: pureos_byzantium
+  subrepo: byzantium/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.2
+  origversion: 1.4.2-2
+  status: outdated
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: pureos_landing
+  subrepo: landing/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-2
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: raspbian_oldstable
+  subrepo: main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-1
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: raspbian_stable
+  subrepo: main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-2
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: raspbian_testing
+  subrepo: main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-3
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: debian_unstable
+  subrepo: sid/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-3
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: deepin_25
+  subrepo: community
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-2
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - misc
+- repo: devuan_4_0
+  subrepo: chimaera/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.2
+  origversion: 1.4.2-2
+  status: outdated
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-3
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: debian_13
+  subrepo: trixie/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-2
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
+- repo: debian_14
+  subrepo: forky/main
+  srcname: tcptrack
+  binnames:
+    - tcptrack
+  visiblename: tcptrack
+  version: 1.4.3
+  origversion: 1.4.3-3
+  status: newest
+  maintainers:
+    - hyperair@debian.org
+  categories:
+    - net
